@@ -13,9 +13,9 @@
 | Property | Value |
 |---|---|
 | **Branch** | main |
-| **Commit** | `27f8e40` — chore: add auto-updating REPO_STATE.md and portable Git hooks for AI context persistence |
-| **Committed At** | 2026-05-05 16:58:04 +0000 |
-| **Total Commits** | 16 |
+| **Commit** | `30e6b60` — chore: regenerate REPO_STATE.md with correct placeholders and current state |
+| **Committed At** | 2026-05-05 16:58:55 +0000 |
+| **Total Commits** | 17 |
 | **Working Tree** | dirty |
 | **Tracked Files** | 57 |
 | **Contributors** | 0 |
@@ -24,6 +24,7 @@
 ## Recent History (last 10 commits)
 
 ```
+30e6b60 chore: regenerate REPO_STATE.md with correct placeholders and current state
 27f8e40 chore: add auto-updating REPO_STATE.md and portable Git hooks for AI context persistence
 a4ec3d7 feat(frontend): add React components for session creation, listing, and transcript viewing
 d13f4c4 feat(frontend): add React application root, main entry, and global state management
@@ -33,13 +34,12 @@ d05e014 chore: add frontend build configuration, Vite tooling, and nginx contain
 83c209d feat(backend): add one-time Google authentication helper for persistent bot sessions
 8613b19 feat(backend): add Deepgram Nova-3 live transcription client with speaker diarization
 4294114 feat(backend): add shared TypeScript types for sessions, transcripts, and API contracts
-f6291e9 chore: add backend build configuration, dependencies, and containerization
 ```
 
 ## Working Tree Status
 
 ```
- M REPO_STATE.md
+ M .githooks/update-state.sh
 ```
 
 ## How This File Works
@@ -50,4 +50,4 @@ f6291e9 chore: add backend build configuration, dependencies, and containerizati
 - **For Agents**: Check this file immediately after entering the repository to know what branch, commit, and state you are working with.
 
 ---
-*Last updated: 2026-05-05T16:58:48Z*
+*Last updated: 2026-05-05T16:59:36Z*
