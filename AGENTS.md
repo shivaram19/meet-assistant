@@ -25,6 +25,11 @@ When modifying this project:
 3. **Research before code.**
    - For new features, limitations workarounds, or integration changes: document in `docs/research/` before implementation.
 
+4. **Read `REPO_STATE.md` at the start of every session.**
+   - This file lives at the repository root and is auto-updated by Git hooks on every commit, checkout, merge, and rewrite.
+   - It contains the current branch, latest commit, recent history, working tree status, and tracked file count.
+   - Purpose: survive context compaction/clearing so no agent starts from scratch.
+
 ## Project Context
 
 - **Purpose**: AI-powered Google Meet transcription bot with speaker diarization.
