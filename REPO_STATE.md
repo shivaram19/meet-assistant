@@ -13,17 +13,18 @@
 | Property | Value |
 |---|---|
 | **Branch** | main |
-| **Commit** | `a4ec3d7` — feat(frontend): add React components for session creation, listing, and transcript viewing |
-| **Committed At** | 2026-05-05 16:52:19 +0000 |
-| **Total Commits** | 15 |
+| **Commit** | `27f8e40` — chore: add auto-updating REPO_STATE.md and portable Git hooks for AI context persistence |
+| **Committed At** | 2026-05-05 16:58:04 +0000 |
+| **Total Commits** | 16 |
 | **Working Tree** | dirty |
-| **Tracked Files** | 51 |
+| **Tracked Files** | 57 |
 | **Contributors** | 0 |
 | **Origin** | https://github.com/shivaram19/meet-assistant.git |
 
 ## Recent History (last 10 commits)
 
 ```
+27f8e40 chore: add auto-updating REPO_STATE.md and portable Git hooks for AI context persistence
 a4ec3d7 feat(frontend): add React components for session creation, listing, and transcript viewing
 d13f4c4 feat(frontend): add React application root, main entry, and global state management
 d05e014 chore: add frontend build configuration, Vite tooling, and nginx containerization
@@ -33,14 +34,12 @@ d05e014 chore: add frontend build configuration, Vite tooling, and nginx contain
 8613b19 feat(backend): add Deepgram Nova-3 live transcription client with speaker diarization
 4294114 feat(backend): add shared TypeScript types for sessions, transcripts, and API contracts
 f6291e9 chore: add backend build configuration, dependencies, and containerization
-6a8dbf1 chore: add Docker Compose orchestration for backend + frontend services
 ```
 
 ## Working Tree Status
 
 ```
-?? .githooks/
-?? REPO_STATE.md
+ M REPO_STATE.md
 ```
 
 ## How This File Works
@@ -51,4 +50,4 @@ f6291e9 chore: add backend build configuration, dependencies, and containerizati
 - **For Agents**: Check this file immediately after entering the repository to know what branch, commit, and state you are working with.
 
 ---
-*Last updated: 2026-05-05T16:57:54Z*
+*Last updated: 2026-05-05T16:58:48Z*
