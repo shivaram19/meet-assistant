@@ -1,0 +1,32 @@
+services:
+  backend:
+    build: ./backend
+    ports:
+      - "127.0.0.1:3001:3000"
+    environment:
+      - DEEPGRAM_API_KEY=${DEEPGRAM_API_KEY}
+      - GOOGLE_BOT_EMAIL=${GOOGLE_BOT_EMAIL:-team@trelolabs.com}
+      - AUTH_STATE_PATH=/app/auth/google-bot-state.json
+      - NODE_ENV=production
+      - PORT=3000
+    volumes:
+      - ./data:/app/data
+      - ./backend/auth:/app/auth
+    networks:
+      - meet-net
+    restart: unless-stopped
+    shm_size: '2gb'
+
+  frontend:
+    build: ./frontend
+    ports:
+      - "127.0.0.1:8083:80"
+    depends_on:
+      - backend
+    networks:
+      - meet-net
+    restart: unless-stopped
+
+networks:
+  meet-net:
+    driver: bridge
