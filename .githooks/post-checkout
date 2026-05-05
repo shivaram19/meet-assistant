@@ -1,0 +1,3 @@
+#!/usr/bin/env bash
+# Regenerate REPO_STATE.md after every checkout (branch switch, clone, etc.)
+"$(git rev-parse --show-toplevel)/.githooks/update-state.sh"
