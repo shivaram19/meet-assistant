@@ -2,10 +2,15 @@
 node_modules/
 
 # Build outputs
-dist/
+backend/dist/
+frontend/dist/
 *.js.map
-*.d.ts
-*.d.ts.map
+
+# Generated TypeScript declarations (build artifacts)
+backend/dist/**/*.d.ts
+backend/dist/**/*.d.ts.map
+frontend/dist/**/*.d.ts
+frontend/dist/**/*.d.ts.map
 
 # Environment variables (secrets)
 .env
